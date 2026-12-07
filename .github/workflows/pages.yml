@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - ai-ui-fieldguide-practical.zip
+      - ai-ui-fieldguide-english.zip
       - .github/workflows/pages.yml
   workflow_dispatch:
 permissions:
@@ -28,8 +28,8 @@ jobs:
       - name: Verify and unpack static website
         shell: bash
         run: |
-          sha256sum --check <<< "8bcf93a83d19eaec16d19f55a2d353af32219d1c6010ebc77ed2447d1c725ed7  ai-ui-fieldguide-practical.zip"
-          unzip -q ai-ui-fieldguide-practical.zip -d _site
+          sha256sum --check <<< "9eea45547a7229811b46ec5bca1d31777da90f9579a220e058b36b4582a42e2c  ai-ui-fieldguide-english.zip"
+          unzip -q ai-ui-fieldguide-english.zip -d _site
           test -f _site/index.html
           test -f _site/studio.html
       - uses: actions/upload-pages-artifact@v3
