@@ -4,8 +4,8 @@
 
 - [在线站点](https://trece13w.github.io/ai-ui-fieldguide/)
 - [表达练习室](https://trece13w.github.io/ai-ui-fieldguide/studio.html)
-- [下载站点源码 ZIP](https://github.com/trece13w/ai-ui-fieldguide/raw/refs/heads/main/ai-ui-fieldguide-public.zip)
+- [下载站点源码 ZIP](https://github.com/trece13w/ai-ui-fieldguide/raw/refs/heads/main/ai-ui-fieldguide-editorial.zip)
 
 ZIP 是完整的静态站点（HTML、CSS、JavaScript、词条、案例和演示），不含原项目的提交历史。解压后，在解压目录运行 `python -m http.server 8000` 并打开 `http://localhost:8000/`，无需构建或 API 密钥。许可证随包提供。
 
-部署使用 GitHub Pages 的 Actions 来源。更新归档时，同步更新 Pages 工作流中的 SHA-256 校验值。
+部署使用 GitHub Pages 的 Actions 来源。发布新版时，先上传经过验收的静态 ZIP，再同步更新 Pages 工作流中的归档文件名与 SHA-256 校验值。
